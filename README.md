@@ -113,6 +113,7 @@ A curated list of awesome applications, softwares, tools and shiny things I love
 - [Fantastical 2](https://flexibits.com/fantastical) - Complete Calendar app replacement which uses natural language for creating events.
 - [Hazel](https://www.noodlesoft.com/hazel.php) - Create rules to automatically keep your files organized.
 - [Paste](http://pasteapp.me) - The new way to copy & paste for Mac.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Stay](https://cordlessdog.com/stay/) - Stay ensures that your windows are where you want them, even as you connect and disconnect displays.
 
 
